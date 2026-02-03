@@ -1,0 +1,91 @@
+[0.037s] Invoking command in '/home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/build/bme_gazebo_basics': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics -DCMAKE_INSTALL_PREFIX=/home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics
+[0.300s] -- The C compiler identification is GNU 13.3.0
+[0.521s] -- The CXX compiler identification is GNU 13.3.0
+[0.577s] -- Detecting C compiler ABI info
+[0.856s] -- Detecting C compiler ABI info - done
+[0.883s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.883s] -- Detecting C compile features
+[0.885s] -- Detecting C compile features - done
+[0.914s] -- Detecting CXX compiler ABI info
+[1.213s] -- Detecting CXX compiler ABI info - done
+[1.239s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.240s] -- Detecting CXX compile features
+[1.241s] -- Detecting CXX compile features - done
+[1.271s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.694s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[2.301s] -- Configuring done (2.2s)
+[2.310s] -- Generating done (0.0s)
+[2.315s] -- Build files have been written to: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/build/bme_gazebo_basics
+[2.326s] Invoked command in '/home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/build/bme_gazebo_basics' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics -DCMAKE_INSTALL_PREFIX=/home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics
+[2.329s] Invoking command in '/home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/build/bme_gazebo_basics': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/build/bme_gazebo_basics -- -j16 -l16
+[2.452s] Invoked command in '/home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/build/bme_gazebo_basics' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/build/bme_gazebo_basics -- -j16 -l16
+[2.484s] Invoking command in '/home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/build/bme_gazebo_basics': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/build/bme_gazebo_basics
+[2.508s] -- Install configuration: ""
+[2.508s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/launch
+[2.509s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/launch/world.launch.py
+[2.509s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/launch/mapping.launch.py
+[2.509s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/launch/labelling.py
+[2.510s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/launch/spawn_robot.launch.py
+[2.510s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/worlds
+[2.510s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/worlds/log
+[2.519s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/worlds/log/COLCON_IGNORE
+[2.519s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/worlds/log/latest
+[2.519s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/worlds/log/latest_build
+[2.519s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/worlds/log/build_2025-08-19_13-18-58
+[2.520s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/worlds/log/build_2025-08-19_13-18-58/events.log
+[2.520s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/worlds/log/build_2025-08-19_13-18-58/logger_all.log
+[2.521s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/worlds/build
+[2.522s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/worlds/build/COLCON_IGNORE
+[2.522s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/worlds/build/.built_by
+[2.523s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/worlds/empty.sdf
+[2.523s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/worlds/install
+[2.524s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/worlds/install/local_setup.ps1
+[2.524s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/worlds/install/COLCON_IGNORE
+[2.524s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/worlds/install/_local_setup_util_sh.py
+[2.525s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/worlds/install/setup.zsh
+[2.526s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/worlds/install/local_setup.sh
+[2.526s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/worlds/install/setup.bash
+[2.527s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/worlds/install/setup.sh
+[2.527s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/worlds/install/local_setup.zsh
+[2.528s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/worlds/install/setup.ps1
+[2.529s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/worlds/install/local_setup.bash
+[2.529s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/worlds/install/.colcon_install_layout
+[2.530s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/worlds/install/_local_setup_util_ps1.py
+[2.530s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/worlds/world.sdf
+[2.531s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/rviz
+[2.531s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/rviz/rviz.rviz
+[2.532s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/rviz/urdf.rviz
+[2.533s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/urdf
+[2.533s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/urdf/mogi_bot_mecanum.urdf
+[2.533s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/urdf/mogi_bot_mecanum.gazebo
+[2.534s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/urdf/materials.xacro
+[2.535s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/meshes
+[2.535s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/meshes/wheel.STL
+[2.539s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/meshes/mogi_bot.blend
+[2.543s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/meshes/mogi_bot.STEP
+[2.545s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/meshes/mecanum_wheel_right.STL
+[2.550s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/meshes/mogi_bot.SLDPRT
+[2.551s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/meshes/wheel.dae
+[2.552s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/meshes/mecanum_wheel_left.STL
+[2.558s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/meshes/mogi_bot.STL
+[2.559s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/meshes/wheel.SLDPRT
+[2.560s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/meshes/wheel.blend
+[2.564s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/meshes/lidar.dae
+[2.565s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/meshes/wheel.STEP
+[2.566s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/meshes/mogi_bot.dae
+[2.567s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/ament_index/resource_index/package_run_dependencies/bme_gazebo_basics
+[2.568s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/ament_index/resource_index/parent_prefix_path/bme_gazebo_basics
+[2.569s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/environment/ament_prefix_path.sh
+[2.569s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/environment/ament_prefix_path.dsv
+[2.569s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/environment/path.sh
+[2.570s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/environment/path.dsv
+[2.570s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/local_setup.bash
+[2.571s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/local_setup.sh
+[2.571s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/local_setup.zsh
+[2.571s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/local_setup.dsv
+[2.572s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/package.dsv
+[2.572s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/ament_index/resource_index/packages/bme_gazebo_basics
+[2.573s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/cmake/bme_gazebo_basicsConfig.cmake
+[2.573s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/cmake/bme_gazebo_basicsConfig-version.cmake
+[2.574s] -- Installing: /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/install/bme_gazebo_basics/share/bme_gazebo_basics/package.xml
+[2.579s] Invoked command in '/home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/build/bme_gazebo_basics' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/varshini/Week-3-4-Gazebo-basics/bme_gazebo_basics/build/bme_gazebo_basics
